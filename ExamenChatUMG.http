@@ -1,0 +1,6 @@
+@ExamenChatUMG_HostAddress = http://localhost:5226
+
+GET {{ExamenChatUMG_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
